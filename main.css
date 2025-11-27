@@ -47,29 +47,35 @@ nav ul li a:hover {
     display: block;
     margin: 25px auto 0;
     border-radius: 10px;
+    position: relative;
+}
+.gato img {
+    width: 270px;
+    height: auto;
+    display: block;
+    top: 43%;
+    align-items: center;
+    position: absolute;
+    transform: translateX(-50%);
 }
 .icones {
     display: flex;
     width: 100%;
     align-items: center;
     justify-content: center;
-    margin-top: auto;
+    margin-top: -30px;
 } 
 .icones button {
     background: none;
     border: none;
     cursor: pointer;
-    margin: 0 10px;
+    margin: 0 13px;
     gap: 66px;
 }
 .icones button img {
-    width: 80px;
-    height: 80px;
+    width: 85px;
+    height: 85px;
     filter: drop-shadow(2px 4px 6px rgba(131, 124, 124, 0.532));
-}
-.icones button img comer {
-    width: 90px;
-    height: 90px;
 }
 
 .icones button img:hover {
