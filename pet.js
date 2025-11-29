@@ -70,7 +70,7 @@ function retornarSpriteInicial(sprite, tempo = 4000) {
     setTimeout(() => {
         spriteTemporario = false;
         if (!gato.src.includes("sprite_1.png")) {
-            gato.src = "sprite-gato/sprite_1.png"; // volta ao normal
+            gato.src = "sprite-gato/sprite_1.png";
         }
     }, tempo);
 }
