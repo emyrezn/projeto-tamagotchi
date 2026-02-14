@@ -53,8 +53,6 @@ function registrarAcao(acao) {
         acao: acao,
         hora: new Date().toLocaleTimeString()
     });
-
-    adicionarItemHistorico(`${acao} — ${historico[historico.length - 1].hora}`);
 }
 
  document.addEventListener("keydown", (event) => {
