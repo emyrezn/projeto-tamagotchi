@@ -103,7 +103,6 @@ nav ul li a:hover {
     line-height: 10px;
     display: flex;
     margin-bottom: 350px;
-
 }
 .status {
     font-family: "Instrument Sans", sans-serif;
@@ -119,6 +118,10 @@ nav ul li a:hover {
     flex-direction: column;
     align-items: center;
     margin-top: 20px;
+    color: aliceblue;
+    font-family: "Sour Gummy", cursive;
+    font-weight: 100;
+    border: #222513;
 }
 .nome input {
     padding: 10px;
